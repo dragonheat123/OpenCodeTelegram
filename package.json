@@ -1,0 +1,20 @@
+{
+  "name": "opencode-telegram-bot",
+  "version": "0.1.0",
+  "description": "Telegram bot that proxies requests to OpenCode server",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "dev": "node --env-file=.env src/index.js",
+    "check": "node --check src/index.js && node --check src/opencode-worker.js && node --check src/worker-pool.js",
+    "openshell:wrap": "bash ./scripts/openshell-wrap.sh",
+    "openshell:sync": "bash ./scripts/openshell-wrap.sh --no-launch"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  }
+}
